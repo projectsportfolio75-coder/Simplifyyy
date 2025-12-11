@@ -24,6 +24,10 @@ app.use('/', require('./routes/index'));
 app.use('/api/qr', require('./routes/qrs'));
 app.use('/api/url', require('./routes/url'));
 
+app.get('/', (req, res) => {
+    res.status(200).json({ success: true, message: 'Server is running...' });
+});
+
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
