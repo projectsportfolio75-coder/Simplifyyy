@@ -10,7 +10,7 @@ const AllQrs = () => {
   useEffect(() => {
     const baseUrl =
       import.meta.env.VITE_APP_NODE_ENV === "production"
-        ? "https://sl8.vercel.app"
+        ? "https://simplifyyy.vercel.app"
         : "http://localhost:5000";
     const apiUrl = baseUrl + "/api/qr/userUrl/" + currentUser.uid;
     const fetchQrs = async () => {

@@ -15,7 +15,7 @@ const UrlCards = ({ url }) => {
   const apiUrl = `https://jsonlink.io/api/extract?url=${url.longUrl}&api_key=${apiKey}`;
   const baseUrl =
     import.meta.env.VITE_APP_NODE_ENV === "production"
-      ? "https://sl8.vercel.app"
+      ? "https://simplifyyy.vercel.app"
       : "http://localhost:5000";
   useEffect(() => {
     const fetchMetadata = async () => {

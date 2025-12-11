@@ -22,7 +22,7 @@ function UrlShortener() {
     setLoading(true);
     event.preventDefault();
     const urlInDev = "http://localhost:5000/api/qr";
-    const urlInProd = "https://sl8.vercel.app/api/qr";
+    const urlInProd = "https://simplifyyy.vercel.app/api/qr";
     const url =
       import.meta.env.VITE_APP_NODE_ENV === "production" ? urlInProd : urlInDev;
     const userId = currentUser.uid;
